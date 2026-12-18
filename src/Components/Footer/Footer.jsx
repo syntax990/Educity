@@ -4,7 +4,7 @@ import "./footer.css";
 const Footer = () => {
   return (
     <div className="footer">
-      <p> @ 2025 Eudusity. All right reserved</p>
+      <p> @ 2026-27 Euducity. All right reserved</p>
       <ul>
         <li>Terms of Services</li>
         <li>privacy policy</li>
