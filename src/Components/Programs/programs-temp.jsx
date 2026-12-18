@@ -1,5 +1,6 @@
 import React from "react";
 import "./programs-temp.css";
+
 import program1 from "../../assets/program1.png";
 import program2 from "../../assets/program2.png";
 import program3 from "../../assets/program3.png";
@@ -8,7 +9,7 @@ import program_icon_1 from "../../assets/program_icon_1.png";
 import program_icon_2 from "../../assets/program_icon_2.png";
 import certificate_icon from "../../assets/certificate_icon.png";
 import certificate_icon1 from "../../assets/certificate_icon1.png";
-import ProgramCard from "../programCard";
+import programCard from "../programCard";
 
 const Programs = () => {
   return (

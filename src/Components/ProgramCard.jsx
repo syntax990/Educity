@@ -1,4 +1,4 @@
-function ProgramCard({ image, icon, title, tall }) {
+function programCard({ image, icon, title, tall }) {
   return (
     <div className="program">
       <img src={image} alt={title} className={tall ? "tall-img" : ""} />
@@ -10,4 +10,4 @@ function ProgramCard({ image, icon, title, tall }) {
   );
 }
 
-export default ProgramCard;
+export default programCard;
